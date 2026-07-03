@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Salomé · vuelve conmigo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=EB+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main id="app">
+
+    <!-- 1. Portada -->
+    <section id="pantalla-pregunta" class="pantalla activa fullscreen" data-pantalla="pregunta">
+      <div class="fondo-corazones" id="fondoCorazones"></div>
+      <div class="contenido-pregunta">
+        <div class="marco-sentimental">
+          <span class="detalle-flor">✧</span>
+          <h1 class="titulo-pregunta">Salomé, <br><span class="palabra-dulce">¿quieres volver conmigo?</span></h1>
+          <span class="detalle-flor">✧</span>
+        </div>
+        <div class="botones-container" id="botonesContainer">
+          <button id="btn-si" class="btn-si">Sí, mi amor ❤️</button>
+          <button id="btn-no" class="btn-no">No 💔</button>
+        </div>
+        <div id="mensaje-corazon" class="mensaje-corazon"></div>
+        <p class="subtitulo-corazones">♡ cada latido te espera ♡</p>
+      </div>
+      <div class="particulas-lila" id="particulasPregunta"></div>
+    </section>
+
+    <!-- 2. Celebración -->
+    <section id="pantalla-celebracion" class="pantalla" data-pantalla="celebracion">
+      <div class="contenido-celebracion">
+        <h2 class="titulo-celebracion">💜 gracias por decir que sí</h2>
+        <p class="texto-celebracion">cada latido vuelve a casa, cada suspiro es tuyo.</p>
+        <button id="btn-continuar" class="btn-continuar">Continuar →</button>
+      </div>
+      <div id="lluvia-corazones" class="lluvia-corazones"></div>
+    </section>
+
+    <!-- 3. Carrusel de cartas -->
+    <section id="pantalla-cartas" class="pantalla" data-pantalla="cartas">
+      <div class="header-cartas">
+        <span class="progreso-texto" id="progreso-texto">0 / 10</span>
+        <div class="barra-progreso"><div class="barra-llena" id="barra-llena"></div></div>
+      </div>
+      <div class="carrusel-container">
+        <div class="carrusel" id="carrusel">
+          <!-- Las cartas se generarán aquí -->
+        </div>
+        <div class="carrusel-controles">
+          <button class="carrusel-btn carrusel-prev" id="carrusel-prev">‹</button>
+          <span class="carrusel-indice" id="carrusel-indice">1 / 10</span>
+          <button class="carrusel-btn carrusel-next" id="carrusel-next">›</button>
+        </div>
+      </div>
+      <div id="particulas-doradas" class="particulas-doradas"></div>
+    </section>
+
+    <!-- 4. Carta final -->
+    <section id="pantalla-carta-final" class="pantalla" data-pantalla="cartaFinal">
+      <div class="carta-final-contenedor">
+        <div class="carta-final-interior">
+          <h3 class="carta-final-titulo">💜 Mi querida Salomé 💜</h3>
+          <div class="carta-final-texto" id="carta-final-texto"></div>
+          <div class="firma-final">— Siempre tú, <span class="firma-nombre">Brayan.</span></div>
+          <button id="btn-cerrar-carta" class="btn-cerrar-carta">Cerrar la carta</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Agradecimiento final (reinicia la página) -->
+    <section id="pantalla-final" class="pantalla" data-pantalla="final">
+      <div class="contenido-final">
+        <h2 class="titulo-final">gracias por leerme</h2>
+        <p class="texto-final">cada palabra es un paso hacia nosotros, cada latido es un te quiero.</p>
+        <span class="despedida-final">— con el corazón, siempre.</span>
+        <p class="mensaje-cierre" id="mensajeCierre">💜 Reiniciando en 5 segundos... 💜</p>
+        <div class="barra-cierre">
+          <div class="barra-cierre-llena" id="barraCierre"></div>
+        </div>
+        <button id="btn-reiniciar-ahora" class="btn-reiniciar-ahora">Volver al inicio ahora</button>
+      </div>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
